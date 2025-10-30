@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Your Cart</h1>
+    <div id="cart-items"></div>
+    <h3>Total: $<span id="total">0</span></h3>
+    <button onclick="checkout()">Checkout</button>
+    <a href="books.html">Back to Books</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
